@@ -1,0 +1,137 @@
+:root {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --home-color: #ff2757;
+    --away-color: #2e86de;
+    --text-light: #ffffff;
+    --accent-yellow: #ffa502;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.scoreboard-container {
+    text-align: center;
+    width: 90%;
+    max-width: 800px;
+}
+
+.timer-container {
+    margin-bottom: 10px;
+}
+.timer-container #timer{
+    font-size: 5rem;
+    margin: 10px 0;
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--accent-yellow);
+}
+
+.main-display {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.team-card{
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.home {
+    border-top: 8px solid var(--home-color);
+}
+
+.away {
+    border-top: 8px solid var(--away-color);
+}
+
+.score {
+    font-size: 6rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.point-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button{
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.1s;
+}
+
+button:active { transform: scale(0.95); }
+
+.point-buttons button{
+    padding: 15px 20px;
+    font-size: 1.2rem;
+    background: #444;
+    color: white;
+}
+
+.btn-minus {
+    margin-top: 15px;
+    background: transparent;
+    color: #888;
+    border: 1px solid #444;
+    padding: 5px 10px;
+}
+
+.timer-controls button {
+    padding: 10px 25px;
+    margin: 0 5px;
+    font-size: 1rem;
+}
+
+.btn-start {
+    background: #2ecc71; 
+    color: white;
+}
+
+.btn-stop {
+    background: #e67e22;
+    color: white;
+}
+
+.footer-controls {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-undo {
+    background: #576574;
+    color: white;
+    padding: 10px 20px;
+}
+
+.btn-reset {
+    background: #c0392b;
+    color: white;
+    padding: 5px 15px;
+    font-size: 0.8rem;
+    opacity: 0.6;   
+}
+
+.btn-reset:hover {
+    opacity: 1;
+}
