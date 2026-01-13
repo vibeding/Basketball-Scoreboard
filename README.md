@@ -36,3 +36,6 @@ End of Game: Click the RESET GAME button and confirm the popup to clear scores a
 
 📱 Mobile Friendly
 The app is designed to be responsive. You can open it on a tablet or smartphone, and the buttons will scale to be easy to tap during a fast-paced game.
+
+🔗 Deployed Link
+https://animated-chebakia-0c6e20.netlify.app/
